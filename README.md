@@ -57,13 +57,14 @@ I'm a Computer Science graduate (BSc, Second Class Upper – Laikipia University
 
 | Project | What it does | Stack |
 |---|---|---|
-| 🏠 **Property Management System** | Property, unit and tenant management, billing and invoices, role-based access, and **M-Pesa STK Push** rent payments built into the app. Built with AI-assisted development (Claude / Claude Code). | Laravel · MySQL · Daraja API |
-| 🛒 **[POS App – Duka Management](https://github.com/Kipngetichkevin/pos-app)** | Point-of-sale and stock management for small shops (dukas): sales, products and inventory. | PHP · MySQL |
-| 🍷 **[Liquor Store Management](https://github.com/Kipngetichkevin/liquor-store-management-)** | Stock, sales and reporting for a liquor store. | Laravel (Blade) · MySQL |
-| 🎟️ **[Aiyo Tickets System](https://github.com/Kipngetichkevin/Aiyotickets-system)** | Event ticketing system. | Laravel (Blade) · MySQL |
+| 🏠 **[Scharge – Property Management SaaS](https://github.com/denniskibett/scharge)** | Multi-company property and rental management: properties, units, tenants and tenancies, invoices and public pay links, **M-Pesa paybill webhooks and STK Push**, water readings, maintenance and cleaning, staff and roles, KYC, subscriptions, bank imports, reports and property websites. Co-built with Dennis Kibet, using AI-assisted development (Claude / Claude Code). | Laravel · MySQL · Daraja API |
+| 🏨 **[HMS – Hotel Management System](https://github.com/denniskibett/hms)** | Front office, guests, rooms and stays with billing, booking requests, facility bookings, kitchen orders and menus, inventory, purchase orders and suppliers, staff rota, leave and payroll, night audit and finance reports. Co-built with Dennis Kibet. | Laravel · MySQL |
+| 🛒 **[POS & Stock Management](https://github.com/Kipngetichkevin/pos-app)** | Multi-branch point of sale: barcode sales, shifts, M-Pesa, stock takes, transfers, suppliers, reports and **KRA eTIMS**. | Laravel 13 · PHP 8.3 · MySQL |
+| 🍷 **[Liquor Store Management](https://github.com/Kipngetichkevin/liquor-store-management-)** | POS checkout with **M-Pesa STK Push**, stock, purchase orders, suppliers, customer loyalty, roles and profit reports. | Laravel · MySQL |
+| 🎟️ **[Aiyo Tickets System](https://github.com/Kipngetichkevin/Aiyotickets-system)** | Event ticketing with **M-Pesa** checkout, **PDF tickets with QR codes**, gate scanning, attendees, reports and payouts. | Laravel · MySQL |
 | 🌐 **[Portfolio website](https://kipngetichkevin.github.io)** | My personal portfolio. | HTML · CSS |
 
-> 💬 Some client projects are private. I'm happy to give a **live demo or screen-recorded walkthrough** on request.
+> 💬 Scharge and HMS were built in collaboration with **[Dennis Kibet](https://github.com/denniskibett)** at Sharet Africa and are hosted on his account. Some client projects are private. I'm happy to give a **live demo or screen-recorded walkthrough** on request.
 
 ---
 
@@ -98,3 +99,4 @@ Docker · CI/CD · Cloud fundamentals · ITIL Foundation · Power BI · Secure s
 I'm open to **ICT Officer, IT Support / Systems Administrator and junior Laravel developer** roles in Kenya (on-site) or remote.
 
 📧 **kipngetichkevin97@gmail.com** · 💼 **[LinkedIn](https://www.linkedin.com/in/kipngetich-kevin-b22026172)** · 📍 Nairobi, Kenya
+
